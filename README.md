@@ -1,5 +1,4 @@
                                Description
-<<<<<<< HEAD
 
 The Hospital Management System (HMS) is -a software application designed to improve the
 management of hospital activities by organizing patient registration, doctor information,
@@ -75,18 +74,10 @@ Example:
 .Cashier → Process Payment  
 .Patient → Request Appointment
 B. Activity Diagram
->>>>>>> origin/solomon
-Example: patient Registration
-.Start  
-. Enter patient information  
-. Validate information  
-. Is the information valid?  
-. If yes, save patient information.  
-. If no, display an error.  
-. End
 
                                          C.Sequence Diagram
            Example: patient Registration
+
 <<<<<<< HEAD
 
 @startuml
@@ -141,19 +132,19 @@ PatientForm --> Receptionist: Show registration result
                                             .  TestResult
                                             .  LaboratoryTechnician
                                             .  Pharmacist
+
 =======
-                      Receptionist → PatientForm → PatientController → Patient → Database
-                                                         D:Class Diagram
-                                                             .User
-                                                             .  Admin
-                                                             .  Doctor
-                                                             .  Patient
-                                                             .  Receptionist
-                                                             .  Appointment
-                                                             .  MedicalRecord
-                                                             .  Bill
-                                                             .  Payment
->>>>>>> origin/solomon
+Receptionist → PatientForm → PatientController → Patient → Database
+D:Class Diagram
+.User
+. Admin
+. Doctor
+. Patient
+. Receptionist
+. Appointment
+. MedicalRecord
+. Bill
+. Payment
 
 ## Group Members
 
@@ -166,14 +157,3 @@ PatientForm --> Receptionist: Show registration result
 | 4 | Alehegn Biset | 0865/17 | alehegnbiset1@gmail.com |https://github.com/alwa1921 |
 | 5 | Solomon Tilahun | 0610/17 | solomontilahun411@gmail.com | https://github.com/solomontilahun411 |
 | 6 | Nardos Getahun | 1741/17 | nardosgetahun12@gmail.com | https://github.com/nardi1227 |
-<<<<<<< HEAD
-=======
-
-## Development Team
-
-### Solomon Tilahun
-
-- Role: Software Development Team Member
-- Branch: solomon
-- GitHub: https://github.com/solomontilahun411
->>>>>>> origin/solomon
