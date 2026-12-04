@@ -62,10 +62,3 @@ Example: patient Registration
 | 5 | Solomon Tilahun | 0610/17 | solomontilahun411@gmail.com | https://github.com/solomontilahun411 |
 | 6 | Nardos Getahun | 1741/17 | nardosgetahun12@gmail.com | https://github.com/nardi1227 |
 
-## Development Team
-
-### Solomon Tilahun
-
-- Role: Software Development Team Member
-- Branch: solomon
-- GitHub: https://github.com/solomontilahun411
