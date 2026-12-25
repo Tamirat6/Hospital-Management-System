@@ -78,7 +78,6 @@ B. Activity Diagram
                                          C.Sequence Diagram
            Example: patient Registration
 
-<<<<<<< HEAD
 
 @startuml
 
@@ -157,3 +156,6 @@ D:Class Diagram
 | 4 | Alehegn Biset | 0865/17 | alehegnbiset1@gmail.com |https://github.com/alwa1921 |
 | 5 | Solomon Tilahun | 0610/17 | solomontilahun411@gmail.com | https://github.com/solomontilahun411 |
 | 6 | Nardos Getahun | 1741/17 | nardosgetahun12@gmail.com | https://github.com/nardi1227 |
+
+
+
