@@ -1,7 +1,7 @@
 Functionalities
 
       The Cashier is supposed to handle all activities regarding patient billing and payment
-      1.Cashier Account Login: The cashier can log in with a username and password to access billing and record patient payments.
+       1.Cashier Account Login: The cashier can log in with a username and password to access billing and record patient payments.
       2. Generate bills:The Cashier will be able to generate bills for hospital services rendered to patients.
 
       3. View Patient Billing Information: The Cashier will be able to view patient billing information.
@@ -18,7 +18,7 @@ Functionalities
 
       9. Manage Outstanding Bills: The Cashier will be able to view and manage unpaid patients bills.
 
-10. Calculate Total Cost: The Cashier will be able to calculate the total cost of hospital services.
+      10. Calculate Total Cost: The Cashier will be able to calculate the total cost of hospital services.
 
       11. Generate Payment Reports: The Cashier will be able to generate daily and monthly payment reports.
 
